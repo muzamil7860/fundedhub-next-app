@@ -1,0 +1,43 @@
+.partner {
+    margin-top: 5rem;
+    &__title {
+        font-size: 45px;
+        text-align: center;
+        color: rgb(70, 73, 79);
+        @media (max-width: 1000px) {
+           font-size: 35px;
+        }
+        @media (max-width: 760px) {
+            font-size: 25px;
+         }
+         @media (max-width: 540px) {
+            font-size: 20px;
+         }
+         @media (max-width: 440px) {
+            font-size: 17px;
+         }
+         @media (max-width: 370px) {
+            font-size: 15px;
+         }
+    }
+    &__paragraph {
+        text-align: center;
+        margin-top: 1rem;
+        width: 100%;
+        font-size: 15px;
+        line-height: 1.3rem;
+        color: rgb(63, 63, 63);
+        font-weight: 600;
+        @media (max-width: 880px) {
+            font-size: 14px;
+         }
+    }
+    &__paragraphtwo {
+        text-align: center;
+        width: 100%;
+        font-size: 15px;
+        line-height: 1.3rem;
+        color: rgb(63, 63, 63);
+        font-weight: 600;
+    }
+}

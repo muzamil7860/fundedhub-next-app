@@ -1,0 +1,34 @@
+//abstract
+
+@import "./abstract/mixins";
+@import "./abstract/variables";
+
+//base
+
+@import "./base/animations";
+@import "./base/base";
+@import "./base/typography";
+@import "./base/utilities";
+
+//components
+
+@import "./components/navbar";
+@import "./components/footer";
+
+//pages
+
+@import "./pages/communities";
+@import "./pages/trading";
+@import "./pages/fund";
+@import "./pages/properties";
+@import "./pages/Carousal";
+@import "./pages/challenge";
+@import "./pages/fundednextchallenge";
+@import "./pages/payout";
+@import "./pages/fundednexttable";
+@import "./pages/login";
+@import "./pages/partner";
+@import "./pages/worldsupport";
+@import "./pages/fundednextteam";
+@import "./pages/globalcommunity";
+@import "./pages/drawer";

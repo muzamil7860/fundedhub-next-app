@@ -1,0 +1,11 @@
+.drawer {
+        display: none;    
+    @media (max-width: 950px) {
+        display: block;
+    }
+}
+.css-10hburv-MuiTypography-root {
+    font-weight: bold !important;
+    font-size: 1.1rem !important;
+    color: rgb(31, 29, 29) !important;
+}

@@ -1,0 +1,150 @@
+.fund {
+    margin-top: 1rem;
+    &__link {
+        display: flex;
+        justify-content: center;
+        text-decoration: none;
+        color: #2962ff;
+    }
+    &__container {
+        margin-top: 3rem;
+        background-image: linear-gradient(
+            to right,
+            #ffffff,
+            rgb(237, 241, 249),
+            rgb(237, 241, 249),
+            rgb(237, 241, 249),
+            rgb(253, 243, 251),
+            rgb(253, 243, 251),
+            rgb(237, 241, 249)
+        );
+        &__allfund {
+            padding: 3rem 0rem;
+            &__section {
+                &__title {
+                    font-size: 40px;
+                    display: flex;
+                    justify-content: center;
+                    color: rgb(41, 42, 52);
+                    @media (max-width: 768px) {
+                        font-size: 30px;
+                    }
+                    @media (max-width: 614px) {
+                        font-size: 23px;
+                    }
+                    @media (max-width: 440px) {
+                        font-size: 19px;
+                    }
+                    @media (max-width: 365px) {
+                        font-size: 16px;
+                    }
+                }
+                &__container {
+                    display: flex;
+                    justify-content: space-evenly;
+                    margin-top: 4rem;
+                    flex-wrap: wrap;
+                    @media (max-width: 1075px) {
+                        flex-wrap: wrap;
+                    }
+                    @media (max-width: 768px) {
+                        gap: 1rem;
+                        padding: 1rem;
+                    }
+                    &__box {
+                        background-color: white;
+                        padding: 1.3rem;
+                        border-radius: 6px;
+                        max-width: 100%;
+                        min-width: 15%;
+                        @media (max-width: 614px) {
+                            max-width: fit-content;
+                        }
+                        &__number {
+                            font-size: 32px;
+                            display: flex;
+                            justify-content: center;
+                            font-weight: bolder;
+                            color: rgb(102, 91, 255);
+                        }
+                        &__title {
+                            display: flex;
+                            justify-content: center;
+                            margin-top: 0.5rem;
+                            font-size: 15px;
+                            color: rgb(102, 102, 102);
+                        }
+                    }
+                }
+            }
+        }
+        &__feautured {
+            padding-left: 4rem;
+            &__section {
+                display: flex;
+                padding: 4rem;
+                justify-content: space-evenly !important;
+                width: 100%;
+                gap: 2rem;
+                @media (max-width: 1340px) {
+                    flex-wrap: wrap;
+                    padding-top: 0px;
+                    justify-content: center;
+                    position: relative;
+                    right: 1.7rem;
+                }
+                &__title {
+                    font-size: 30px;
+                    font-weight: bold;
+                    color: rgb(148, 150, 149);
+                    margin-top: 2rem;
+                    @media (max-width: 768px) {
+                        margin-top: 0px;
+                    }
+                    @media (max-width: 1422px) {
+                        font-size: 25px;
+                    }
+                    @media (max-width: 400px) {
+                        margin-top: 0rem;
+                        font-size: 20px;
+                    }
+                }
+                &__border {
+                    border-left: 1px solid rgb(148, 150, 149);
+                    height: 80px;
+                    margin-top: 0.7rem;
+                    @media (max-width: 1380px) {
+                        display: none;
+                    }
+                }
+                &__imagelinks {
+                    gap: 1rem;
+                    @media (max-width: 1484px) {
+                        margin-top: 1rem;
+                    }
+                    &__container {
+                        display: flex;
+                        gap: 6rem;
+                        flex-wrap: wrap;
+                        width: 900px;
+                        @media (max-width: 1340px) {
+                            width: 100%;
+                            justify-content: center;
+                        }
+                        &__nasdaq {
+                            width: 280px;
+                            position: relative;
+                            bottom: 0.5rem;
+                            object-fit: cover;
+                        }
+                    }
+                    &__containertwo {
+                        display: flex;
+                        gap: 6rem;
+                        margin-top: 1rem;
+                    }
+                }
+            }
+        }
+    }
+}

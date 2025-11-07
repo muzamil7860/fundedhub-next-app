@@ -1,0 +1,52 @@
+.fundednextteam {
+   display: flex;
+   justify-content: space-evenly;
+   margin-top: 5rem;
+   &__description {
+      &__title {
+         font-size: 45px;
+         color: rgb(70, 73, 79);
+      }
+      &__paragraph {
+         margin-top: 1rem;
+         width: 100%;
+         font-size: 18px;
+         line-height: 1.3rem;
+         color: rgb(63, 63, 63);
+         font-weight: 500;
+      }
+      &__paragraphone {
+         width: 100%;
+         margin-top: 0.5rem;
+         font-size: 18px;
+         line-height: 1.3rem;
+         color: rgb(63, 63, 63);
+         font-weight: 600;
+      }
+   }
+}
+.fundednextteam__video {
+   position: relative;
+ }
+ 
+ .video-container {
+   position: relative;
+   width: 400px; /* Adjust the width */
+   height: 300px; /* Adjust the height */
+ }
+ 
+ .rotated-svg {
+   position: absolute;
+   width: 100%;
+   height: 100%;
+   transform: rotate(45deg); /* Adjust the angle as needed */
+ }
+ 
+ .video {
+   position: absolute;
+   width: 100%;
+   height: 100%;
+   top: 0;
+   left: 0;
+ }
+ 

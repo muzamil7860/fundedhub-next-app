@@ -1,0 +1,11 @@
+.worldsupport__video {
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+    border-radius: 10px;
+    margin-top: 3rem;
+    flex-wrap: wrap;
+    img {
+        border-radius: 10px;
+    }
+}

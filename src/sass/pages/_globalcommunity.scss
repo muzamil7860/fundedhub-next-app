@@ -1,0 +1,94 @@
+.globalcommunity {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    &__box {
+        background-color: #8c86ff;
+        border: 1px solid white;
+        padding: 3rem;
+        width: 80%;
+        border-radius: 6px;
+        @media (max-width: 1300px) {
+            padding: 0rem;
+        }
+        &__title {
+            font-size: 45px;
+            text-align: center;
+            color: white;
+            margin-top: 1rem;
+
+            @media (max-width: 1300px) {
+                font-size: 35px;
+
+            }
+            @media (max-width: 1000px) {
+                font-size: 30px;
+            }
+            @media (max-width: 900px) {
+                font-size: 25px;
+            }
+            @media (max-width: 768px) {
+                font-size: 20px;
+            }
+            @media (max-width: 550px) {
+                font-size: 15px;
+            }
+        }
+        &__paragraph {
+            color: rgb(168, 168, 168);
+            text-align: justify;
+            margin-top: 2rem;
+            align-items: center;
+            display: flex;
+            justify-content: center;
+            p {
+                width: 74%;
+                font-size: 19px;
+                line-height: 2rem;
+                color: white;
+                font-weight: 600;
+                @media (max-width: 768px) {
+                    font-size: 15px;
+                }
+            }
+        }
+        &__buttonbox {
+            display: flex;
+            justify-content: center;
+            margin-top: 2rem;
+            gap: 5rem;
+            flex-wrap: wrap;
+            @media (max-width: 458px) {
+                margin-top: 0rem;
+            }
+            @media (max-width: 768px) {
+                gap: 1rem;
+            }
+            &__discord {
+                &__button {
+                    color: white !important;
+                    background-color: rgb(41, 40, 65) !important;
+                    padding: 1rem !important;
+                    font-weight: bold !important;
+                    @media (max-width: 768px) {
+                        padding: .7rem !important;
+                        font-size: small !important;
+                    }
+                }
+            }
+            &__facebook {
+                &__button {
+                    color: white !important;
+                    background-color: rgb(24, 119, 242) !important;
+                    padding: 1rem !important;
+                    font-weight: bold !important;
+                    @media (max-width: 768px) {
+                        padding: .7rem !important;
+                        font-size: small !important;
+                    }
+                }
+            }
+        }
+    }
+}

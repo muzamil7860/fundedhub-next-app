@@ -1,0 +1,70 @@
+.footer {
+    background-color: rgb(21, 22, 22);
+    padding: 5rem;
+    &__container {
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+    }
+    &__contact {
+        &__title {
+            color: white;
+            margin-top: 2rem; 
+            font-size: 22px;
+            margin-bottom: 1rem;
+        }
+        &__fundednextlink {
+            color: rgb(168, 168, 168);
+            font-size: 18px;
+            margin-bottom: 0.7rem;
+        }
+        &__follow {
+            margin-top: 5rem;
+            color: white;
+        }
+    }
+    &__link {
+        margin-top: 2.3rem;
+    }
+    &__paragraph {
+        color: rgb(168, 168, 168);
+        text-align: justify;
+        margin-top: 2rem;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        p {
+            width: 79%;
+            line-height: 1.5rem;
+            font-size: 12px;
+            font-weight: bold;
+            @media (max-width: 768px) {
+                width: 100%;
+            }
+        }
+    }
+    &__paragraphone {
+        color: rgb(168, 168, 168);
+        text-align: justify;
+        margin-top: 0.5rem;
+        align-items: center;
+        display: flex;
+        justify-content: center;
+        p {
+            width: 79%;
+            line-height: 1.5rem;
+            font-size: 12px;
+            font-weight: bold;
+            @media (max-width: 768px) {
+                width: 100%;
+            }
+        }
+    }
+    &__lasttitle {
+        font-size: 0.875rem;
+        line-height: 1.25rem;
+        text-align: center;
+        color: white;
+        margin-top: 0.5rem;
+    }
+}

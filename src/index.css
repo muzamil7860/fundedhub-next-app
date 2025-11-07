@@ -1,0 +1,14 @@
+.communities {
+  margin-top: 4rem;
+  background-image: url("./assets/Images/brand-promise-hero-image.png");
+  background-size: cover !important;
+  padding-top: 2.5rem;
+  background-attachment: fixed;
+  background-repeat: round;
+  padding-bottom: 2.5rem;
+}
+.globalcommunity{
+  background-image: url("./assets/Images/cta-static-bg.jpg");
+  margin-top: 7rem;
+  background-repeat: no-repeat;
+}
